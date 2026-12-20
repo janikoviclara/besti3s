@@ -1,0 +1,512 @@
+
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Our story ❤️</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Quicksand:wght@400;500;600;700&display=swap"
+          rel="stylesheet">
+</head>
+
+<body>
+
+    <div id="password-screen" style="
+    position: fixed; inset: 0; z-index: 999999;
+    display: flex; align-items: center; justify-content: center;
+    padding: 24px; box-sizing: border-box;
+    background: linear-gradient(135deg, #fff4f8, #f8e4ed);
+    font-family: 'Quicksand', sans-serif; text-align: center;">
+    <form id="password-form" style="
+        width: 100%; max-width: 360px; padding: 36px 26px;
+        box-sizing: border-box; border-radius: 24px;
+        background: rgba(255,255,255,.94);
+        box-shadow: 0 12px 40px rgba(150,80,110,.14);">
+        <div style="font-size: 38px; color: #c77b9d; margin-bottom: 12px;">♡</div>
+        <h2 style="color: #81566b; margin: 0 0 10px;">Before you enter...</h2>
+        <p style="color: #98778a; margin: 0 0 22px;">Enter the password. ♡</p>
+        <input id="password-input" type="password" placeholder="Jelszó"
+            autocomplete="current-password" required
+            style="width: 100%; box-sizing: border-box; padding: 13px 15px;
+            border: 1px solid #e8cbd8; border-radius: 12px; outline: none;
+            font: inherit; margin-bottom: 14px; text-align: center;">
+        <button type="submit" style="
+            width: 100%; padding: 13px; border: 0; border-radius: 12px;
+            background: #c77b9d; color: white; font: 700 15px 'Quicksand', sans-serif;
+            cursor: pointer;">Confirm ♡</button>
+        <p id="password-error" role="alert"
+            style="min-height: 20px; color: #b94d70; font-size: 13px; margin: 14px 0 0;"></p>
+    </form>
+</div>
+
+<div id="protected-content" style="display: none;">
+
+    <main class="main-container">
+
+        <section class="love-card">
+
+            <div class="heart">♥</div>
+
+            <h1>Egy barátság<br>története</h1>
+
+            <p class="subtitle">
+                Egy barátság, amit az élet ajándékozott
+            </p>
+
+            
+            <button class="start-button" id="start-button" type="button">
+                Nézzük meg, honnan indultunk♡
+               <span class="arrow">♡</span>
+            </button>
+
+
+        </section>
+
+    </main>
+
+    
+<!-- KÖZÖS EMLÉKEK GALÉRIÁJA -->
+
+<section class="gallery-page" id="gallery-page" hidden>
+
+    <header class="gallery-header">
+        <h2>Memories</h2>
+        <p>A régi szép idők ♡</p>
+        
+        <p>2016-2018-2019</p>
+    </header>
+
+    <div class="polaroid-gallery">
+
+        <div class="polaroid">
+            <img src="image0.jpeg" alt="Közös emlékünk 1">
+            <p class="photo-date">2018. 03. 04.</p>
+        </div>
+
+        <div class="polaroid">
+            <img src="image5.jpeg" alt="Közös emlékünk 2">
+            <p class="photo-date">2018. 08. 19.</p>
+        </div>
+
+        <div class="polaroid">
+            <img src="imm.jpeg" alt="Közös emlékünk 3">
+            <p class="photo-date">2016. 08. 09.</p>
+        </div>
+
+        <div class="polaroid">
+            <img src="ccc.jpeg" alt="Közös emlékünk 4">
+            <p class="photo-date">2016. 10. 27.</p>
+        </div>
+
+        <div class="polaroid">
+            <img src="image9.jpeg" alt="Közös emlékünk 5">
+            <p class="photo-date">2018. 03. 04.</p>
+        </div>
+
+        <div class="polaroid">
+            <img src="image10.jpeg">
+            <p class="photo-date">2016. 06. 26.</p>
+        </div>
+
+           <div class="polaroid">
+            <img src="image11.jpeg">
+            <p class="photo-date">2016. 06. 26.</p>
+        </div>
+
+           <div class="polaroid">
+            <img src="image13.jpeg">
+            <p class="photo-date">2016. 06. 26.</p>
+        </div>
+
+           <div class="polaroid">
+            <img src="image14.jpeg">
+            <p class="photo-date">2016. 06. 26.</p>
+        </div>
+
+        
+           <div class="polaroid">
+            <img src="image15.jpeg">
+            <p class="photo-date">2016. 06. 26.</p>
+        </div>
+
+        <div class="polaroid">
+            <img src="image16.jpeg">
+            <p class="photo-date">2016. 06. 26.</p>
+        </div>
+
+        <div class="polaroid">
+            <img src="image17.jpeg">
+            <p class="photo-date">2019. 02. 01.</p>
+        </div>
+
+         <div class="polaroid">
+            <img src="image18.jpeg">
+            <p class="photo-date">2016. 06. 26.</p>
+        </div>
+
+          <div class="polaroid">
+            <img src="vv.jpeg">
+            <p class="photo-date">2019. 04. 27.</p>
+        </div>
+
+          <div class="polaroid">
+            <img src="gff.jpeg">
+            <p class="photo-date">2019. 07. 16.</p>
+        </div>
+
+       
+
+    </div>
+
+    <div class="gallery-back">
+         <button class="back-button" type="button">← Vissza</button>
+    </div>
+
+    <div class="gallery-next">
+        <button class="next-button" type="button">
+            Tovább <span>→</span>
+        </button>
+    </div>
+
+</section>
+
+
+<section class="story-page" id="story-page" hidden>
+    <h2 class="story-heading">Ahogy minden elkezdődött</h2>
+
+
+    <div class="first-meet">
+        <div class="first-meet-photo">
+            <img src="gagdga.jpeg" alt="Egy találkozás, ami mindent elindított">
+        </div>
+
+        <div class="first-meet-content">
+            <div class="story-date">2014. 09. 01.</div>
+
+            <h3>Az első találkozásunk</h3>
+
+            <p>
+                Akkor még egyikünk sem tudta, hogy az iskolában megismert lány egyszer ennyire fontos része lesz az életének ♡
+            </p>
+        </div>
+    </div>
+
+
+    <div class="first-meet second-meet">
+        <div class="first-meet-content">
+            <div class="story-date">2015. 08. 09.
+            </div>
+
+            <h3>Az első szülinap, amit együtt ünnepeltünk</h3>
+
+            <p>
+                Akkor még nem is gondoltam volna, hogy egyszer ennyi közös születésnap, 
+                ünneplés és boldog pillanat áll majd mögöttünk. De ez volt az egyik első, amit együtt élhettünk át ♡
+            </p>
+        </div>
+
+        <div class="first-meet-photo">
+            <img src="ergde.jpeg" alt="Egy közös emlékünk">
+        </div>
+    </div>
+
+    <div class="gallery-back">
+        <button class="back-button" type="button">← Vissza</button>
+    </div>
+
+
+    <div class="gallery-next">
+        <button class="next-button story-next-button" type="button">
+            Tovább <span>→</span>
+        </button>
+    </div>
+
+
+</section>
+
+
+<section class="messages-page" id="messages-page" hidden>
+
+    <h2 class="messages-heading">Az elmúlt időszak ♡</h2>
+
+    <div class="messages-gallery">
+
+        <div class="message-card">
+            <img src="sdwfwe.jpeg" alt="Első QR-kódos üzenet">
+        </div>
+
+        <div class="message-card">
+            <img src="wefewffewf.jpeg" alt="Második QR-kódos üzenet">
+        </div>
+
+        <div class="message-card">
+            <img src="efwfdds.jpeg" alt="Harmadik QR-kódos üzenet">
+        </div>
+
+        <div class="message-card">
+            <img src="ddsda.jpeg" alt="Negyedik QR-kódos üzenet">
+        </div>
+
+        <div class="message-card">
+            <img src="ddddddddd.jpeg" alt="Ötödik QR-kódos üzenet">
+        </div>
+
+         <div class="message-card">
+            <img src="wewweewf.jpeg" alt="Ötödik QR-kódos üzenet">
+        </div>
+
+    </div>
+
+    <div class="message-navigation">
+        <div class="gallery-back">
+            <button class="back-button" type="button">← Vissza</button>
+        </div>
+
+        <div class="gallery-next">
+            <button class="next-button" type="button">
+                Tovább <span>→</span>
+            </button>
+        </div>
+    </div>
+
+</section>
+
+
+<section class="scratch-page" id="scratch-page" hidden>
+
+    <div class="scratch-decoration decoration-one">♡</div>
+    <div class="scratch-decoration decoration-two">✧</div>
+    <div class="scratch-decoration decoration-three">♡</div>
+
+    <div class="scratch-heading">
+        <div class="scratch-small-title">NEKED, SZERETETTEL</div>
+        <h2>Egy üzenet neked…</h2>
+        <p>Kapard le, és megtalálod. ♡</p>
+    </div>
+
+    <div class="scratch-card">
+        <div class="scratch-card-top">
+            <span>♡</span>
+            <span>BESTIE</span>
+            <span>♡</span>
+        </div>
+
+        <div class="scratch-message">
+            <div class="scratch-heart">♥</div>
+            <h3>A legjobb barátnőmnek</h3>
+            <p>
+                Sajnos pénzt nem nyertél, de egy életre szóló barátnőt igen. 
+                Remélem tudod, milyen szerencsés vagy😂❤️
+                <br>
+                <br>
+
+
+                Ha valamit szeretnék hogy soha ne felejts el, az az, 
+                hogy mennyire örülök annak, hogy az életem része vagy. 
+                Nem is kívánhattam volna nálad jobb barátnőt ♡
+            </p>
+            <div class="scratch-signature">Imádlak ♡</div>
+        </div>
+
+        <canvas id="scratch-canvas"></canvas>
+    </div>
+
+    <p class="scratch-hint">♡ Húzd végig az ujjad vagy a kurzorod a felületen ♡</p>
+
+    <div class="scratch-navigation">
+        <button class="back-button scratch-back-button" type="button">
+            ← Vissza
+        </button>
+
+        <button class="next-button scratch-next-button" type="button">
+            Tovább <span>→</span>
+        </button>
+    </div>
+
+</section>
+
+
+
+
+
+
+
+
+
+
+<section class="story-messages-page" id="story-messages-page" hidden>
+
+    <div class="story-messages-heading">
+        <span>APRÓ PILLANATOK, NAGY EMLÉKEK</span>
+        <h2>A mi kis világunk ♡</h2>
+        <p>Egy kis visszatekintés a közös pillanatainkra és a régi beszélgetéseinkre</p>
+    </div>
+
+    <!-- ELSŐ RÉSZ -->
+    <div class="story-first-row">
+
+        <div class="first-message-block">
+            <div class="story-photo-frame phone-frame">
+                <img src="rgztžzč.jpeg" alt="Az első üzenetem">
+            </div>
+
+            <div class="story-date-label">2025. JÚLIUS 19.</div>
+            <h3>A sok közös pillanat közül</h3>
+            <p>
+                Vannak képek, amik elsőre talán teljesen hétköznapinak tűnnek,
+                mégis rengeteg emléket őriznek. Ez is egy azok közül amikre mindig jó visszanézni ♡
+            </p>
+        </div>
+
+        <div class="wide-memory-block">
+            <div class="story-photo-frame wide-photo-frame">
+                <img src="rrrrew.jpeg" alt="Egy közös pillanatunk">
+            </div>
+            <div class="wide-photo-caption">
+                <span>♡</span> Egy nap, amit jó újraélni
+                <p class="story-date">2025. JÚLIUS 19.</p>                    
+            </div>
+        </div>
+
+    </div>
+
+    <!-- MÁSODIK RÉSZ -->
+    <div class="story-message-section">
+        <div class="story-section-heading">
+            
+            <h3>Üzenetek a régi időkből...</h3>
+        </div>
+
+        <div class="future-screenshots">
+            <div class="story-photo-frame">
+                <img src="uruuu.jpeg" alt="Egy fontos beszélgetésünk első része">
+            </div>
+        
+
+            <div class="story-photo-frame">
+                <img src="fwrowowi.jpeg" alt="Egy fontos beszélgetésünk második része">
+            </div>
+            <p class="story-date" style="text-align: center;">2023. JANUÁR 15. és 2023. JÚLIUS 7</p>
+        </div>
+    </div>
+
+  
+
+
+
+
+    <div class="story-messages-navigation">
+        <button class="back-button story-messages-back" type="button">
+            ← Vissza
+        </button>
+
+        <button class="next-button story-messages-next" type="button">
+            Tovább <span>→</span>
+        </button>
+    </div>
+
+</section>
+
+
+
+
+
+
+
+<section class="scratch-finish-page final-scrapbook-page" id="scratch-finish-page" hidden>
+
+    <div class="final-decoration final-decoration-one">♡</div>
+    <div class="final-decoration final-decoration-two">✧</div>
+    <div class="final-decoration final-decoration-three">♡</div>
+
+    <div class="final-letter">
+
+        <div class="final-tape"></div>
+
+        <div class="final-letter-top">
+            <span>♡</span>
+            <span>A LITTLE LETTER FOR YOU</span>
+            <span>♡</span>
+        </div>
+
+        <h2>És mennyi minden vár még ránk… ♡</h2>
+
+        <div class="final-divider">✧ ───── ♡ ───── ✧</div>
+
+        <div class="final-letter-text">
+
+            <p>Remélem neked is sikerült egy kicsit visszarepülnöd azokba az időkbe, amikor még minden olyan más volt. Mennyi minden történt azóta, és mennyi közös emléket gyűjtöttünk össze.</p>
+
+            <p>Néha belegondolok, milyen régen ismerjük már egymást. Annyi minden változott az évek alatt, felnőttünk, változtunk, új dolgokat éltünk át, de közben rengeteg olyan pillanatunk lett, amin még most is ugyanúgy tudunk nevetni. A régi képek, a beszélgetéseink, a hülyeségeink.</p>
+
+            <p>Köszönöm a sok nevetést, a közös emlékeket, a beszélgetéseket és azt hogy ennyi mindent megélhettünk együtt. Remélem még rengeteg új kép, program, beszélgetés és olyan pillanat vár ránk amiket majd évekkel később is jó lesz elővenni.</p>
+
+            <p>Nem tudom merre visz majd minket az élet, mennyit változunk még vagy hol leszünk néhány év múlva. De remélem, hogy akkor is lesznek közös történeteink, amiket újra és újra felidézhetünk.</p>
+
+            <p class="final-love-line"><strong>Nagyon szeretlek te bolond. Köszönöm hogy vagy nekem és hogy ilyen sok szép emlékünk van együtt </strong> ♡</p>
+
+        </div>
+
+        <div class="final-heart">♥</div>
+
+        <div class="final-letter-bottom">
+            WITH LOVE, YOUR BEST FRIEND ♡
+        </div>
+
+    </div>
+
+    <div class="final-navigation">
+        <button class="back-button finish-back-button" type="button">
+            ← Vissza
+        </button>
+    </div>
+
+</section>
+
+
+
+
+<script src="script.js"></script>
+
+
+<script>
+    // IDE írd a saját jelszavadat az idézőjelek közé.
+    const correctPassword = "nikol_lara";
+
+    const passwordForm = document.getElementById("password-form");
+    const passwordInput = document.getElementById("password-input");
+    const passwordScreen = document.getElementById("password-screen");
+    const protectedContent = document.getElementById("protected-content");
+    const passwordError = document.getElementById("password-error");
+
+    passwordForm.addEventListener("submit", function (event) {
+        event.preventDefault();
+
+        if (passwordInput.value === correctPassword) {
+            passwordScreen.style.display = "none";
+            protectedContent.style.display = "block";
+            sessionStorage.setItem("website-unlocked", "yes");
+        } else {
+            passwordError.textContent = "The password is incorrect, try again! ♡";
+            passwordInput.value = "";
+            passwordInput.focus();
+        }
+    });
+
+    // Ugyanabban a böngészőfül-munkamenetben nem kell újra beírni.
+    if (sessionStorage.getItem("website-unlocked") === "yes") {
+        passwordScreen.style.display = "none";
+        protectedContent.style.display = "block";
+    }
+</script>
+
+
+</body>
+</html>
